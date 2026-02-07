@@ -1,5 +1,7 @@
 # Modern Flutter Dashboard 🚀
 
+![Dashboard Preview](dashboard.gif)
+
 A high-performance, responsive, and visually stunning administrative dashboard built with Flutter. Designed for a premium user experience with real-time data visualization and professional management tools.
 
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
@@ -75,4 +77,3 @@ lib/
 ---
 
 Developed with ❤️ for powerful multi-tenant systems.
-# flutter_modern_dashboard
